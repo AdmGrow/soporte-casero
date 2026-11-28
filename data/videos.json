@@ -423,13 +423,13 @@
     {
       "fecha": "2026-12-06T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Encabezado, pie y números de página",
-      "youtube_id": null,
+      "titulo": "Encabezado, pie de página y números de página en Google Docs",
+      "youtube_id": "A5YNvUAX5DU",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 29,
       "menu": "Insertar",
-      "post": null,
+      "post": "blog/encabezado-pie-numeros-pagina-google-docs.html",
       "issue": 29
     },
     {
