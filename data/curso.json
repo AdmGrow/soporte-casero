@@ -457,12 +457,13 @@
       "n": 30,
       "menu": "Insertar",
       "titulo": "Marca de agua",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-06T17:00:00-03:00",
+      "youtube_id": "nfZ72Zqkdqw",
+      "post": "blog/marca-de-agua-google-docs.html",
       "issue": 30,
-      "bloque": "Insertar"
+      "bloque": "Insertar",
+      "titulo_video": "Cómo poner una marca de agua en Google Docs #shorts"
     },
     {
       "n": 31,
