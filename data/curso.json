@@ -656,23 +656,25 @@
       "n": 46,
       "menu": "Herramientas",
       "titulo": "Diccionario y traducir documento",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-14T17:00:00-03:00",
+      "youtube_id": "Idm4IP4Vf9A",
+      "post": "blog/diccionario-traducir-google-docs.html",
       "issue": 46,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Diccionario y traducir documento en Google Docs"
     },
     {
       "n": 47,
       "menu": "Herramientas",
       "titulo": "Accesibilidad: lector de pantalla y braille",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-15T09:00:00-03:00",
+      "youtube_id": "k39wevI2yrM",
+      "post": "blog/lector-de-pantalla-accesibilidad-google-docs.html",
       "issue": 47,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Accesibilidad en Google Docs: lector de pantalla y braille"
     },
     {
       "n": 48,

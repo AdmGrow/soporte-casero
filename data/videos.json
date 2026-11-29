@@ -627,25 +627,25 @@
     {
       "fecha": "2026-12-14T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Diccionario y traducir documento",
-      "youtube_id": null,
+      "titulo": "Diccionario y traducir documento en Google Docs",
+      "youtube_id": "Idm4IP4Vf9A",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 46,
       "menu": "Herramientas",
-      "post": null,
+      "post": "blog/diccionario-traducir-google-docs.html",
       "issue": 46
     },
     {
       "fecha": "2026-12-15T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Accesibilidad: lector de pantalla y braille",
-      "youtube_id": null,
+      "titulo": "Accesibilidad en Google Docs: lector de pantalla y braille",
+      "youtube_id": "k39wevI2yrM",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 47,
       "menu": "Herramientas",
-      "post": null,
+      "post": "blog/lector-de-pantalla-accesibilidad-google-docs.html",
       "issue": 47
     },
     {
