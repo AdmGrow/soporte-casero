@@ -675,25 +675,25 @@
     {
       "fecha": "2026-12-16T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Añadir texto con Gemini (Ayúdame a escribir)",
-      "youtube_id": null,
+      "titulo": "Gemini en Google Docs: Ayúdame a escribir paso a paso",
+      "youtube_id": "Ttq1_CXBkuY",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 49,
       "menu": "Gemini",
-      "post": null,
+      "post": "blog/ayudame-a-escribir-gemini-google-docs.html",
       "issue": 49
     },
     {
       "fecha": "2026-12-17T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Mejorar el texto seleccionado con Gemini",
-      "youtube_id": null,
+      "titulo": "Mejorar el texto seleccionado con Gemini en Google Docs",
+      "youtube_id": "pOB2W5nkOqY",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 50,
       "menu": "Gemini",
-      "post": null,
+      "post": "blog/mejorar-texto-gemini-google-docs.html",
       "issue": 50
     },
     {
