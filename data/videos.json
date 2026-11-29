@@ -507,13 +507,13 @@
     {
       "fecha": "2026-12-09T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Interlineado y espacio entre párrafos",
-      "youtube_id": null,
+      "titulo": "Interlineado y espacio entre párrafos en Google Docs: 1,5 y doble",
+      "youtube_id": "UGw3C6CcmfY",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 36,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/interlineado-espaciado-google-docs.html",
       "issue": 36
     },
     {
