@@ -651,13 +651,13 @@
     {
       "fecha": "2026-12-15T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Bordes y sombreado",
-      "youtube_id": null,
+      "titulo": "Bordes y sombreado en Google Docs: resaltá un párrafo",
+      "youtube_id": "OuF7tfUmKEc",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 48,
-      "menu": "Herramientas",
-      "post": null,
+      "menu": "Formato",
+      "post": "blog/bordes-sombreado-google-docs.html",
       "issue": 48
     },
     {

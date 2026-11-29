@@ -678,14 +678,15 @@
     },
     {
       "n": 48,
-      "menu": "Herramientas",
+      "menu": "Formato",
       "titulo": "Bordes y sombreado",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-15T17:00:00-03:00",
+      "youtube_id": "OuF7tfUmKEc",
+      "post": "blog/bordes-sombreado-google-docs.html",
       "issue": 48,
-      "bloque": "Herramientas"
+      "bloque": "Formato",
+      "titulo_video": "Bordes y sombreado en Google Docs: resaltá un párrafo"
     },
     {
       "n": 49,
