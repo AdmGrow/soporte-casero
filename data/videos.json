@@ -663,13 +663,13 @@
     {
       "fecha": "2026-12-16T09:00:00-03:00",
       "tipo": "largo",
-      "titulo": "Google Docs: menú Gemini paso a paso",
-      "youtube_id": null,
+      "titulo": "Google Docs: menú Gemini paso a paso (tutorial completo)",
+      "youtube_id": "pK2HhhGrImo",
       "playlist": "Google Docs paso a paso",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": null,
       "menu": "Gemini",
-      "post": null,
+      "post": "blog/google-docs-menu-gemini.html",
       "issue": 61
     },
     {

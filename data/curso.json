@@ -7,7 +7,7 @@
     "opciones_nivel1": 93,
     "subopciones": 123,
     "total": 216,
-    "cubiertas": 198
+    "cubiertas": 203
   },
   "bloque1": {
     "nombre": "Bloque 1 – Lo básico",
@@ -109,7 +109,15 @@
     },
     {
       "menu": "Gemini",
-      "opciones": 5
+      "opciones": 5,
+      "largo": {
+        "titulo": "Google Docs: menú Gemini paso a paso (tutorial completo)",
+        "estado": "programado",
+        "issue": 61,
+        "fecha": "2026-12-16T09:00:00-03:00",
+        "youtube_id": "pK2HhhGrImo",
+        "post": "blog/google-docs-menu-gemini.html"
+      }
     },
     {
       "menu": "Extensiones",
