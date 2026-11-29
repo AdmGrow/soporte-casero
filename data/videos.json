@@ -495,13 +495,13 @@
     {
       "fecha": "2026-12-09T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Alinear y sangría",
-      "youtube_id": null,
+      "titulo": "Alinear y sangría en Google Docs: centrar, justificar y sangría",
+      "youtube_id": "NE7YphJodbc",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 35,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/alinear-sangria-google-docs.html",
       "issue": 35
     },
     {
