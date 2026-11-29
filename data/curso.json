@@ -7,7 +7,7 @@
     "opciones_nivel1": 93,
     "subopciones": 123,
     "total": 216,
-    "cubiertas": 121
+    "cubiertas": 178
   },
   "bloque1": {
     "nombre": "Bloque 1 – Lo básico",
@@ -85,7 +85,15 @@
     },
     {
       "menu": "Formato",
-      "opciones": 59
+      "opciones": 59,
+      "largo": {
+        "titulo": "Google Docs: menú Formato paso a paso (tutorial completo)",
+        "estado": "programado",
+        "issue": 59,
+        "fecha": "2026-12-07T17:00:00-03:00",
+        "youtube_id": "5v0VVP-hgME",
+        "post": "blog/google-docs-menu-formato.html"
+      }
     },
     {
       "menu": "Herramientas",

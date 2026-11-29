@@ -459,13 +459,13 @@
     {
       "fecha": "2026-12-07T17:00:00-03:00",
       "tipo": "largo",
-      "titulo": "Google Docs: menú Formato paso a paso",
-      "youtube_id": null,
+      "titulo": "Google Docs: menú Formato paso a paso (tutorial completo)",
+      "youtube_id": "5v0VVP-hgME",
       "playlist": "Google Docs paso a paso",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": null,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/google-docs-menu-formato.html",
       "issue": 59
     },
     {
