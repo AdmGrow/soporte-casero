@@ -471,25 +471,25 @@
     {
       "fecha": "2026-12-08T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Tachado, superíndice, versalita y mayúsculas",
-      "youtube_id": null,
+      "titulo": "Tachado, superíndice, versalita y mayúsculas en Google Docs",
+      "youtube_id": "1HsHk1Irs4Q",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 33,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/tachado-superindice-versalita-mayusculas-google-docs.html",
       "issue": 33
     },
     {
       "fecha": "2026-12-08T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Estilos de párrafo y títulos",
-      "youtube_id": null,
+      "titulo": "Estilos de párrafo y títulos en Google Docs: Título, Encabezado 1 y 2",
+      "youtube_id": "CVN3k1jHtJk",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 34,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/estilos-de-parrafo-titulos-google-docs.html",
       "issue": 34
     },
     {
