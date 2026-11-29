@@ -543,11 +543,11 @@
     {
       "n": 37,
       "menu": "Formato",
-      "titulo": "Columnas",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "titulo": "Columnas en Google Docs: texto en 2 o 3 columnas",
+      "estado": "programado",
+      "fecha": "2026-12-10T09:00:00-03:00",
+      "youtube_id": "tkmnp4Ec9uU",
+      "post": "blog/columnas-google-docs.html",
       "issue": 37,
       "bloque": "Formato"
     },

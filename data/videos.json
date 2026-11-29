@@ -519,13 +519,13 @@
     {
       "fecha": "2026-12-10T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Columnas",
-      "youtube_id": null,
+      "titulo": "Columnas en Google Docs: texto en 2 o 3 columnas",
+      "youtube_id": "tkmnp4Ec9uU",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 37,
       "menu": "Formato",
-      "post": null,
+      "post": "blog/columnas-google-docs.html",
       "issue": 37
     },
     {
