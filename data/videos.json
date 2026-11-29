@@ -603,25 +603,25 @@
     {
       "fecha": "2026-12-13T17:00:00-03:00",
       "tipo": "short",
-      "titulo": "Citas y bibliografía",
-      "youtube_id": null,
+      "titulo": "Citas y bibliografía en Google Docs: APA, MLA o Chicago",
+      "youtube_id": "XhrNcVnebko",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 44,
       "menu": "Herramientas",
-      "post": null,
+      "post": "blog/citas-bibliografia-google-docs.html",
       "issue": 44
     },
     {
       "fecha": "2026-12-14T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Números de línea",
-      "youtube_id": null,
+      "titulo": "Números de línea en Google Docs: numerá cada renglón",
+      "youtube_id": "1bom3jeL4xo",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 45,
       "menu": "Herramientas",
-      "post": null,
+      "post": "blog/numeros-de-linea-google-docs.html",
       "issue": 45
     },
     {

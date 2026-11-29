@@ -632,23 +632,25 @@
       "n": 44,
       "menu": "Herramientas",
       "titulo": "Citas y bibliografía",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-13T17:00:00-03:00",
+      "youtube_id": "XhrNcVnebko",
+      "post": "blog/citas-bibliografia-google-docs.html",
       "issue": 44,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Citas y bibliografía en Google Docs: APA, MLA o Chicago"
     },
     {
       "n": 45,
       "menu": "Herramientas",
       "titulo": "Números de línea",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-14T09:00:00-03:00",
+      "youtube_id": "1bom3jeL4xo",
+      "post": "blog/numeros-de-linea-google-docs.html",
       "issue": 45,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Números de línea en Google Docs: numerá cada renglón"
     },
     {
       "n": 46,
