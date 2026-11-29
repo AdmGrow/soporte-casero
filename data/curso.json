@@ -1,13 +1,13 @@
 {
   "curso": "Curso de Google Documentos",
-  "actualizado": "2026-11-23",
+  "actualizado": "2026-11-29",
   "conteo_real": {
     "fecha": "2026-11-18",
     "menus": 9,
     "opciones_nivel1": 93,
     "subopciones": 123,
     "total": 216,
-    "cubiertas": 180
+    "cubiertas": 198
   },
   "bloque1": {
     "nombre": "Bloque 1 – Lo básico",
@@ -97,7 +97,15 @@
     },
     {
       "menu": "Herramientas",
-      "opciones": 19
+      "opciones": 19,
+      "largo": {
+        "titulo": "Google Docs: menú Herramientas paso a paso (tutorial completo)",
+        "estado": "programado",
+        "issue": 60,
+        "fecha": "2026-12-12T09:00:00-03:00",
+        "youtube_id": "m7gHLADHzk8",
+        "post": "blog/google-docs-menu-herramientas.html"
+      }
     },
     {
       "menu": "Gemini",
@@ -588,12 +596,13 @@
       "n": 41,
       "menu": "Herramientas",
       "titulo": "Ortografía y gramática",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-12T17:00:00-03:00",
+      "youtube_id": "DtjB4ztOi8E",
+      "post": "blog/ortografia-gramatica-google-docs.html",
       "issue": 41,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Ortografía y gramática en Google Docs: corregí errores en segundos"
     },
     {
       "n": 42,
@@ -610,13 +619,14 @@
     {
       "n": 43,
       "menu": "Herramientas",
-      "titulo": "Cambios sugeridos y comparar documentos",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "titulo": "Sustituciones automáticas (©, ½, →)",
+      "estado": "programado",
+      "fecha": "2026-12-13T09:00:00-03:00",
+      "youtube_id": "uaeY1DMFtlQ",
+      "post": "blog/sustituciones-automaticas-google-docs.html",
       "issue": 43,
-      "bloque": "Herramientas"
+      "bloque": "Herramientas",
+      "titulo_video": "Sustituciones automáticas en Google Docs: © ½ y → al escribir"
     },
     {
       "n": 44,
@@ -654,7 +664,7 @@
     {
       "n": 47,
       "menu": "Herramientas",
-      "titulo": "Escribir por voz",
+      "titulo": "Accesibilidad: lector de pantalla y braille",
       "estado": "pendiente",
       "fecha": null,
       "youtube_id": null,
@@ -665,7 +675,7 @@
     {
       "n": 48,
       "menu": "Herramientas",
-      "titulo": "Preferencias y accesibilidad",
+      "titulo": "Bordes y sombreado",
       "estado": "pendiente",
       "fecha": null,
       "youtube_id": null,
