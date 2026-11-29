@@ -447,13 +447,13 @@
     {
       "fecha": "2026-12-07T09:00:00-03:00",
       "tipo": "short",
-      "titulo": "Notas al pie",
-      "youtube_id": null,
+      "titulo": "Cómo poner notas al pie en Google Docs",
+      "youtube_id": "qBzRZv94NT4",
       "playlist": "Shorts – Google Docs",
-      "estado": "planificado",
+      "estado": "programado",
       "leccion": 31,
       "menu": "Insertar",
-      "post": null,
+      "post": "blog/notas-al-pie-google-docs.html",
       "issue": 31
     },
     {

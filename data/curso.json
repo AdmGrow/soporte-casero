@@ -469,12 +469,13 @@
       "n": 31,
       "menu": "Insertar",
       "titulo": "Notas al pie",
-      "estado": "pendiente",
-      "fecha": null,
-      "youtube_id": null,
-      "post": null,
+      "estado": "programado",
+      "fecha": "2026-12-07T09:00:00-03:00",
+      "youtube_id": "qBzRZv94NT4",
+      "post": "blog/notas-al-pie-google-docs.html",
       "issue": 31,
-      "bloque": "Insertar"
+      "bloque": "Insertar",
+      "titulo_video": "Cómo poner notas al pie en Google Docs #shorts"
     },
     {
       "n": 32,
