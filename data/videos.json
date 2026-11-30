@@ -699,13 +699,13 @@
     {
       "fecha": "2026-12-17T17:00:00-03:00",
       "tipo": "largo",
-      "titulo": "Google Docs: menú Extensiones paso a paso",
+      "titulo": "Google Docs: menú Extensiones paso a paso (tutorial completo)",
       "youtube_id": null,
       "playlist": "Google Docs paso a paso",
       "estado": "planificado",
       "leccion": null,
       "menu": "Extensiones",
-      "post": null,
+      "post": "blog/google-docs-menu-extensiones.html",
       "issue": 62
     },
     {
@@ -735,13 +735,13 @@
     {
       "fecha": "2026-12-19T09:00:00-03:00",
       "tipo": "largo",
-      "titulo": "Google Docs: menú Ayuda paso a paso",
+      "titulo": "Google Docs: menú Ayuda paso a paso (tutorial completo)",
       "youtube_id": null,
       "playlist": "Google Docs paso a paso",
       "estado": "planificado",
       "leccion": null,
       "menu": "Ayuda",
-      "post": null,
+      "post": "blog/google-docs-menu-ayuda.html",
       "issue": 63
     },
     {

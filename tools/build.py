@@ -89,9 +89,9 @@ for i,p in enumerate(posts):
     ld.append({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":B},{"@type":"ListItem","position":2,"name":C['curso'],"item":B+'curso/'},{"@type":"ListItem","position":3,"name":p['titulo'],"item":B+path}]})
     W(path,page(path,p['titulo'],p['resumen'],art,ld,p['imagen'],'article'))
 for p in largos:
-    path=f'blog/{p["slug"]}.html';body=re.sub(r'\{IMG:([^:}]+):([^}]+)\}',img,p['body']);yt=p['youtube_id']
+    path=f'blog/{p["slug"]}.html';body=re.sub(r'\{IMG:([^:}]+):([^}]+)\}',img,p['body']);yt=p.get('youtube_id') or ''
     bloque=p.get('bloque') or b1['nombre']; est=p.get('estado') or 'programado'
-    vid=f'''<div class="estreno" data-fecha="{p["fecha"]}" data-yt="{yt}" data-largo="1"><p><b>Estreno del video:</b> {fmt(p["fecha"])}</p><p class="falta" aria-live="polite"></p><noscript><p><a href="https://youtu.be/{yt}">Ver el video en YouTube</a></p></noscript></div>'''
+    vid=(f'''<div class="estreno" data-fecha="{p["fecha"]}" data-yt="{yt}" data-largo="1"><p><b>Estreno del video:</b> {fmt(p["fecha"])}</p><p class="falta" aria-live="polite"></p><noscript><p><a href="https://youtu.be/{yt}">Ver el video en YouTube</a></p></noscript></div>''' if yt else f'''<div class="estreno"><p><b>El video sale el {fmt(p["fecha"])}.</b> Esta guía ya está disponible; cuando se publique el video lo incrustamos acá.</p><p class="soon">próximamente</p></div>''')
     fu=''.join(f'<li><a href="{u}" rel="noopener">{e(u)}</a></li>' for u in p['fuentes'])
     art=f'''<article class="post"><p class="crumbs"><a href="../curso/index.html">Curso de Google Documentos</a> › {e(bloque)}</p>
 <p class="kicker">Video largo · {e(bloque)}</p><h1>{e(p["titulo"])}</h1>
@@ -101,7 +101,8 @@ for p in largos:
 <p class="src"><b>Fuentes oficiales (Ayuda de Editores de Documentos de Google):</b></p><ul class="src">{fu}</ul><p class="src">Capturas propias en un documento de ejemplo («Lista de compras»). El video usa voz generada con IA.</p>
 <p class="actions"><a class="btn" href="../curso/index.html">Ver el curso completo</a><a class="btn ghost" href="{CH}" rel="noopener">Suscribite al canal</a></p></article>'''
     ld=[{"@context":"https://schema.org","@type":"Article","headline":p['titulo'],"description":p['resumen'],"image":B+p['imagen'],"datePublished":p['fecha'],"dateModified":p['fecha'],"inLanguage":"es-AR","mainEntityOfPage":B+path,"author":ORG,"publisher":ORG,"keywords":', '.join(p['etiquetas']),"isPartOf":{"@type":"Course","name":C['curso'],"url":B+'curso/'},
-        "video":{"@type":"VideoObject","name":p['titulo'],"description":p['resumen'],"thumbnailUrl":f'https://i.ytimg.com/vi/{yt}/hqdefault.jpg',"uploadDate":p['fecha'],"duration":p.get('duracion','PT3M23S'),"contentUrl":f'https://youtu.be/{yt}',"embedUrl":f'https://www.youtube.com/embed/{yt}'}}]
+        }]
+    if yt: ld[0]["video"]={"@type":"VideoObject","name":p['titulo'],"description":p['resumen'],"thumbnailUrl":f'https://i.ytimg.com/vi/{yt}/hqdefault.jpg',"uploadDate":p['fecha'],"duration":p.get('duracion','PT3M23S'),"contentUrl":f'https://youtu.be/{yt}',"embedUrl":f'https://www.youtube.com/embed/{yt}'}
     W(path,page(path,p['titulo'],p['resumen'],art,ld,p['imagen'],'article'))
 def cards(d):
     return '<div class="grid">'+''.join(f'''<article class="card"><a href="{d}blog/{p["slug"]}.html"><img src="{d}{p["imagen"]}" alt="" loading="lazy" width="1225" height="800"></a><div class="cb"><p class="kicker">Lección {p["leccion"]} · {fmt(p["fecha"],False)}</p><h3><a href="{d}blog/{p["slug"]}.html">{e(p["titulo"])}</a></h3><p class="date">{e(p["resumen"][:150])}…</p></div></article>''' for p in reversed(posts))+'</div>'

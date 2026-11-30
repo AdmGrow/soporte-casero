@@ -121,11 +121,27 @@
     },
     {
       "menu": "Extensiones",
-      "opciones": 8
+      "opciones": 8,
+      "largo": {
+        "titulo": "Google Docs: menú Extensiones paso a paso (tutorial completo)",
+        "estado": "planificado",
+        "issue": 62,
+        "fecha": "2026-12-17T17:00:00-03:00",
+        "youtube_id": null,
+        "post": "blog/google-docs-menu-extensiones.html"
+      }
     },
     {
       "menu": "Ayuda",
-      "opciones": 8
+      "opciones": 8,
+      "largo": {
+        "titulo": "Google Docs: menú Ayuda paso a paso (tutorial completo)",
+        "estado": "planificado",
+        "issue": 63,
+        "fecha": "2026-12-19T09:00:00-03:00",
+        "youtube_id": null,
+        "post": "blog/google-docs-menu-ayuda.html"
+      }
     }
   ],
   "lecciones": [
