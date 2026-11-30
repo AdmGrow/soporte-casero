@@ -37,6 +37,30 @@ Guiones: [s01-crear-hoja.md](s01-crear-hoja.md), [s02-escribir-celdas.md](s02-es
 
 Slides 9:16 de S01 a S05: presentaciones de borrador internas del canal (privadas; no se publica el enlace). Formato 9:16, 5 diapositivas, marca @soporteCasero, franja inferior libre para el overlay de YouTube, notas del orador listas para la voz Elio. S03 usa la grilla real de «Gastos del mes». En S04 y S05 faltan capturas de la barra inferior de pestañas y de la lista de hojas: hay recuadros «Captura pendiente» para que se superpongan tomas reales antes o al armar Vids. El canal no admite escenas solo de texto.
 
+## Bloque 2 del plan ampliado — Menú Archivo → L2
+
+El bloque tiene 8 Shorts (S06 a S13) más L2. En este lote van **S06 a S11** (guion y slides 9:16) y el **guion de L2** (sin slides propias). Quedan pendientes los Shorts **S12** (configuración: región, moneda y zona horaria) y **S13** (imprimir y configurar la página). L2 ya recorre esos dos temas, porque se publica antes que todos los Shorts del bloque.
+
+| ID | Tipo | Título para YouTube | Horario (ART) |
+|----|------|---------------------|----------------|
+| L2 | Largo | Google Sheets: menú Archivo paso a paso (tutorial completo) | 23/12/2026 09:00 |
+| S06 | Short | Cómo importar un Excel o un CSV en Google Sheets #Shorts | 23/12/2026 17:00 |
+| S07 | Short | Cómo copiar, mover y borrar una hoja de Sheets #Shorts | 24/12/2026 09:00 (feriado, confirmar) |
+| S08 | Short | Cómo compartir un Google Sheets (roles y enlace) #Shorts | 24/12/2026 17:00 (feriado, confirmar) |
+| S09 | Short | Cómo enviar un Sheets por correo (Excel o PDF) #Shorts | 25/12/2026 09:00 (feriado, confirmar) |
+| S10 | Short | Cómo descargar Google Sheets en Excel, PDF o CSV #Shorts | 25/12/2026 17:00 (feriado, confirmar) |
+| S11 | Short | Cómo recuperar una versión anterior en Google Sheets #Shorts | 26/12/2026 09:00 |
+| S12 | Short | *(siguiente lote)* Configuración de la hoja: región, moneda y zona horaria | 26/12/2026 17:00 |
+| S13 | Short | *(siguiente lote)* Cómo imprimir y configurar la página en Google Sheets | 27/12/2026 09:00 |
+
+S07, S08 y S09 se acortaron para no pasar de 60 caracteres (el título oficial queda en cada guion). S06, S10 y S11 ya entraban. El calendario marca feriado el 24 y el 25/12: se respetan esas horas hasta que se decida otra cosa.
+
+Guiones: [s06-importar-excel-csv.md](s06-importar-excel-csv.md), [s07-copia-mover-borrar.md](s07-copia-mover-borrar.md), [s08-compartir-roles-enlace.md](s08-compartir-roles-enlace.md), [s09-enviar-por-correo.md](s09-enviar-por-correo.md), [s10-descargar-excel-pdf-csv.md](s10-descargar-excel-pdf-csv.md), [s11-historial-versiones.md](s11-historial-versiones.md) y [l2-menu-archivo.md](l2-menu-archivo.md). El detalle también está en las pestañas «Guion S06» a «Guion S11» y «Guion L2» de la hoja interna.
+
+Slides 9:16 de S06 a S11: borradores internos (privadas; no se publica el enlace). Las escenas de proceso muestran la barra real de «Gastos del mes» con un recuadro en Archivo. Faltan los menús abiertos y los cuadros de importar, copiar, mover, papelera, compartir, correo, descargar e historial: hay recuadros «Captura pendiente». En compartir, correo e historial hay que tapar correos, avatares y nombres reales; al mover, no mostrar carpetas personales. S10, escena 4, reutiliza la grilla real (el original sigue en Drive).
+
+Fuentes oficiales de este bloque (consultadas el 29/11/2026): importar, enviar y descargar — https://support.google.com/docs/answer/9331167?hl=es-419 ; crear copia y descargar — https://support.google.com/docs/answer/49114?hl=es-419 ; exportar e imprimir — https://support.google.com/docs/answer/9330963?hl=es-419 ; compartir — https://support.google.com/drive/answer/2494822?hl=es-419 ; historial — https://support.google.com/docs/answer/190843?hl=es-419&co=GENIE.Platform%3DDesktop y https://support.google.com/docs/answer/9331169?hl=es-419 ; configuración regional — https://support.google.com/docs/answer/58515?hl=es-419 ; atajos (Ctrl+P, historial) — https://support.google.com/docs/answer/181110?hl=es-419&co=GENIE.Platform%3DDesktop.
+
 ## Material de formato (ya no es S03/S04)
 
 Lo que se había armado como S03 «Negrita, color y relleno» y S04 «Formato de moneda y fecha» **no se borró**. Pasó al bloque 6 del plan ampliado:
@@ -56,9 +80,11 @@ Solo Ayuda de Google / Centro de Aprendizaje, en es-419 cuando está disponible.
 - S35 formato de texto: https://support.google.com/docs/answer/46973?hl=es-419
 - S36 / S37 números, moneda, fecha y región: https://support.google.com/docs/answer/56470?hl=es-419 y https://support.google.com/docs/answer/58515?hl=es-419
 
-## Qué falta en este lote (S03–S05 y L1)
+## Qué falta (lotes ya entregados)
 
 - Capturas de la barra de pestañas y de la lista de hojas (S04 y S05), para reemplazar los recuadros «Captura pendiente».
+- Capturas de menús y cuadros del bloque Archivo (S06 a S11, y más adelante S12 y S13): Importar, Crear una copia, Mover, papelera, Compartir, enviar por correo, Descargar e historial de versiones. Tapar datos personales.
+- Guion y slides de S12 y S13 (último lote del bloque Archivo).
 - Render en Google Vids (voz Elio, sin música) y por lo tanto no hay archivo MP4.
 - Slides 16:9 de L1 (se reciclan S01 a S05; no se armaron en este lote).
 - Programar S03–S05 y L1 en YouTube Studio cuando haya MP4 revisado (S01 y S02 ya están programados). Programar está autorizado en ese momento: 2 por turno, máximo 5 al día, 2 publicados al día.
