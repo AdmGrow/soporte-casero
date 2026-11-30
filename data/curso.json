@@ -724,34 +724,37 @@
       "n": 51,
       "menu": "Extensiones",
       "titulo": "Complementos",
-      "estado": "pendiente",
-      "fecha": null,
+      "estado": "planificado",
+      "fecha": "2026-12-18T09:00:00-03:00",
       "youtube_id": null,
-      "post": null,
+      "post": "blog/complementos-google-docs.html",
       "issue": 51,
-      "bloque": "Extensiones"
+      "bloque": "Extensiones",
+      "titulo_video": "Complementos en Google Docs: cómo encontrarlos en Marketplace"
     },
     {
       "n": 52,
       "menu": "Extensiones",
-      "titulo": "Apps Script básico",
-      "estado": "pendiente",
-      "fecha": null,
+      "titulo": "Elegir un complemento seguro (ficha y permisos)",
+      "estado": "planificado",
+      "fecha": "2026-12-18T17:00:00-03:00",
       "youtube_id": null,
-      "post": null,
+      "post": "blog/elegir-complemento-seguro-google-docs.html",
       "issue": 52,
-      "bloque": "Extensiones"
+      "bloque": "Extensiones",
+      "titulo_video": "Antes de instalar un complemento en Google Docs: permisos y ficha"
     },
     {
       "n": 53,
       "menu": "Ayuda",
       "titulo": "Buscar en los menús y atajos de teclado",
-      "estado": "pendiente",
-      "fecha": null,
+      "estado": "planificado",
+      "fecha": "2026-12-19T17:00:00-03:00",
       "youtube_id": null,
-      "post": null,
+      "post": "blog/buscar-en-menus-atajos-google-docs.html",
       "issue": 53,
-      "bloque": "Ayuda"
+      "bloque": "Ayuda",
+      "titulo_video": "Buscar en los menús y atajos de teclado en Google Docs"
     }
   ]
 }

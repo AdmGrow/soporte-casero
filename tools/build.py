@@ -66,8 +66,12 @@ def rel(les):
 for i,p in enumerate(posts):
     les=next(x for x in L if x['n']==p['leccion']);path=f'blog/{p["slug"]}.html'
     body=re.sub(r'\{IMG:([^:}]+):([^}]+)\}',img,p['body'])
-    yt=p['youtube_id'];short=f'https://youtube.com/shorts/{yt}'
-    vid=f'''<div class="estreno" data-fecha="{p["fecha"]}" data-yt="{yt}"><p><b>Estreno del Short:</b> {fmt(p["fecha"])}</p><p class="falta" aria-live="polite"></p><noscript><p><a href="{short}">Ver el Short en YouTube</a></p></noscript></div>'''
+    yt=p.get('youtube_id') or ''
+    if yt:
+        short=f'https://youtube.com/shorts/{yt}'
+        vid=f'''<div class="estreno" data-fecha="{p["fecha"]}" data-yt="{yt}"><p><b>Estreno del Short:</b> {fmt(p["fecha"])}</p><p class="falta" aria-live="polite"></p><noscript><p><a href="{short}">Ver el Short en YouTube</a></p></noscript></div>'''
+    else:
+        vid=f'''<div class="estreno"><p><b>El Short sale el {fmt(p["fecha"])}.</b> Esta guía ya está disponible; cuando se publique el video lo incrustamos acá.</p><p class="soon">próximamente</p></div>'''
     prev=f'<a href="{posts[i-1]["slug"]}.html">← {e(posts[i-1]["titulo"])}</a>' if i else '<span></span>'
     nxt=f'<a href="{posts[i+1]["slug"]}.html">{e(posts[i+1]["titulo"])} →</a>' if i<len(posts)-1 else '<span></span>'
     art=f'''<article class="post"><p class="crumbs"><a href="../curso/index.html">Curso de Google Documentos</a> › {e(les["menu"])} › Lección {les["n"]}</p>
@@ -79,9 +83,10 @@ for i,p in enumerate(posts):
 <p class="actions"><a class="btn" href="../curso/index.html">Ver el curso completo</a><a class="btn ghost" href="{CH}" rel="noopener">Suscribite al canal</a></p>
 <nav class="pager" aria-label="Lecciones">{prev}{nxt}</nav></article>'''
     ld=[{"@context":"https://schema.org","@type":["Article","HowTo"],"headline":p['titulo'],"name":p['titulo'],"description":p['resumen'],"image":B+p['imagen'],"datePublished":p['fecha'],"dateModified":p['fecha'],"inLanguage":"es-AR","mainEntityOfPage":B+path,"author":ORG,"publisher":ORG,"keywords":', '.join(p['etiquetas']),"isPartOf":{"@type":"Course","name":C['curso'],"url":B+'curso/'},
-        "step":[{"@type":"HowToStep","position":k+1,"name":re.sub('<[^>]+>','',h),"url":f'{B}{path}#paso-{k+1}'} for k,h in enumerate(re.findall(r'<h2 id="paso-\d">(.*?)</h2>',p['body']))],
-        "video":{"@type":"VideoObject","name":p['titulo'],"description":p['resumen'],"thumbnailUrl":f'https://i.ytimg.com/vi/{yt}/hqdefault.jpg',"uploadDate":p['fecha'],"contentUrl":short,"embedUrl":f'https://www.youtube.com/embed/{yt}'}},
-        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":B},{"@type":"ListItem","position":2,"name":C['curso'],"item":B+'curso/'},{"@type":"ListItem","position":3,"name":p['titulo'],"item":B+path}]}]
+        "step":[{"@type":"HowToStep","position":k+1,"name":re.sub('<[^>]+>','',h),"url":f'{B}{path}#paso-{k+1}'} for k,h in enumerate(re.findall(r'<h2 id="paso-\d">(.*?)</h2>',p['body']))]}]
+    if yt:
+        ld[0]["video"]={"@type":"VideoObject","name":p['titulo'],"description":p['resumen'],"thumbnailUrl":f'https://i.ytimg.com/vi/{yt}/hqdefault.jpg',"uploadDate":p['fecha'],"contentUrl":short,"embedUrl":f'https://www.youtube.com/embed/{yt}'}
+    ld.append({"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":B},{"@type":"ListItem","position":2,"name":C['curso'],"item":B+'curso/'},{"@type":"ListItem","position":3,"name":p['titulo'],"item":B+path}]})
     W(path,page(path,p['titulo'],p['resumen'],art,ld,p['imagen'],'article'))
 for p in largos:
     path=f'blog/{p["slug"]}.html';body=re.sub(r'\{IMG:([^:}]+):([^}]+)\}',img,p['body']);yt=p['youtube_id']
@@ -108,6 +113,7 @@ pmap={p['leccion']:p for p in posts}
 def row(x,d='../'):
     p=pmap.get(x['n']);t=e(x['titulo'])
     if p and x['estado'] in('publicado','programado'): t=f'<a href="{d}blog/{p["slug"]}.html">{e(x.get("titulo_video") or x["titulo"])}</a><br><span class="soon">{fmt(x["fecha"])}</span>'
+    elif p: t=f'<a href="{d}blog/{p["slug"]}.html">{e(x.get("titulo_video") or x["titulo"])}</a><br><span class="soon">próximamente'+(f' · {fmt(x.get("fecha") or p.get("fecha"))}' if (x.get("fecha") or p.get("fecha")) else '')+'</span>'
     else: t+=' <span class="soon">· próximamente</span>'
     if x.get('issue'): t+=f' <a class="soon" href="{REPO}/issues/{x["issue"]}" rel="noopener">issue #{x["issue"]}</a>'
     return f'<li><span class="n">{x["n"]:02d}</span><span>{t}</span>{badge(x["estado"],x.get("fecha"))}</li>'
