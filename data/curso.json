@@ -124,10 +124,10 @@
       "opciones": 8,
       "largo": {
         "titulo": "Google Docs: menú Extensiones paso a paso (tutorial completo)",
-        "estado": "planificado",
+        "estado": "programado",
         "issue": 62,
         "fecha": "2026-12-17T17:00:00-03:00",
-        "youtube_id": null,
+        "youtube_id": "S8x3vsfD-7A",
         "post": "blog/google-docs-menu-extensiones.html"
       }
     },
@@ -136,10 +136,10 @@
       "opciones": 8,
       "largo": {
         "titulo": "Google Docs: menú Ayuda paso a paso (tutorial completo)",
-        "estado": "planificado",
+        "estado": "programado",
         "issue": 63,
         "fecha": "2026-12-19T09:00:00-03:00",
-        "youtube_id": null,
+        "youtube_id": "E74lHYkWB10",
         "post": "blog/google-docs-menu-ayuda.html"
       }
     }
@@ -740,9 +740,9 @@
       "n": 51,
       "menu": "Extensiones",
       "titulo": "Complementos",
-      "estado": "planificado",
+      "estado": "programado",
       "fecha": "2026-12-18T09:00:00-03:00",
-      "youtube_id": null,
+      "youtube_id": "IaT0XfW6_V0",
       "post": "blog/complementos-google-docs.html",
       "issue": 51,
       "bloque": "Extensiones",
@@ -752,9 +752,9 @@
       "n": 52,
       "menu": "Extensiones",
       "titulo": "Elegir un complemento seguro (ficha y permisos)",
-      "estado": "planificado",
+      "estado": "programado",
       "fecha": "2026-12-18T17:00:00-03:00",
-      "youtube_id": null,
+      "youtube_id": "CN2L2JUOL7Q",
       "post": "blog/elegir-complemento-seguro-google-docs.html",
       "issue": 52,
       "bloque": "Extensiones",
@@ -764,9 +764,9 @@
       "n": 53,
       "menu": "Ayuda",
       "titulo": "Buscar en los menús y atajos de teclado",
-      "estado": "planificado",
+      "estado": "programado",
       "fecha": "2026-12-19T17:00:00-03:00",
-      "youtube_id": null,
+      "youtube_id": "G3M_-b6blhw",
       "post": "blog/buscar-en-menus-atajos-google-docs.html",
       "issue": 53,
       "bloque": "Ayuda",
