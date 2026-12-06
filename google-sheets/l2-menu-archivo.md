@@ -102,7 +102,7 @@ Si lo que querés es el archivo en tu computadora, andá a Archivo y hacé clic 
 
 ### Capítulo 6 — Recuperar una versión anterior
 
-Si borraste un gasto, por ejemplo la fila de Alquiler, o cambiaste un monto que no era, podés volver atrás. En Archivo, andá a Historial de versiones y hacé clic en Ver historial de versiones. En la computadora también sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha. Hace falta permiso de edición. En la lista, hacé clic en una marca de tiempo para ver esa versión, y fijate si el Alquiler volvió a aparecer. En este tutorial no mostramos nombres reales de editores. Si esa es la que querés, hacé clic en Restablecer esta versión. Ojo: al restablecer, se borra el historial de cambios celda por celda de antes. Si no estás seguro, o necesitás conservarlo, primero creá una copia de esa versión, y trabajá sobre la copia.
+Si borraste un gasto, por ejemplo la fila de Alquiler, o cambiaste un monto que no era, podés volver atrás. En Archivo, andá a Historial de versiones y hacé clic en Ver historial de versiones. En la computadora también sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha. Hace falta permiso de edición. En la lista, hacé clic en una marca de tiempo para ver esa versión, y fijate si el Alquiler volvió a aparecer. En este tutorial no mostramos nombres reales de editores. Si esa es la que querés, hacé clic en Restaurar esta versión. Ojo: al restaurar, se borra el historial de cambios celda por celda de antes. Si no estás seguro, o necesitás conservarlo, primero creá una copia de esa versión, y trabajá sobre la copia.
 
 ### Capítulo 7 — Configuración: región, moneda y zona horaria
 
