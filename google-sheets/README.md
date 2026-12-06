@@ -20,6 +20,8 @@ Playlists ya creadas en YouTube:
 
 El plan original de 19 entregables queda más abajo, como referencia histórica. La numeración y los temas de S03 en adelante ya no coinciden con ese plan.
 
+Desde el 06/12/2026, los largos de la serie van con 1150 a 1250 palabras de narración (unos 9 minutos a 130 ppm), para superar los 8 minutos y admitir mid-rolls.
+
 ## Bloque 1 del plan ampliado — Desde cero → L1
 
 | ID | Tipo | Título para YouTube | Horario (ART) |
