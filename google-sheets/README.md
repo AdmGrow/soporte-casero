@@ -85,7 +85,7 @@ Solo Ayuda de Google / Centro de Aprendizaje, en es-419 cuando está disponible.
 ## Qué falta (lotes ya entregados)
 
 - Capturas de la barra de pestañas y de la lista de hojas (S04 y S05), para reemplazar los recuadros «Captura pendiente».
-- Capturas de menús y cuadros del bloque Archivo (S06 a S11, y más adelante S12 y S13): Importar, Crear una copia, Mover, papelera, Compartir, enviar por correo, Descargar e historial de versiones. Tapar datos personales.
+- Capturas de menús y cuadros del bloque Archivo (S06 a S11, y más adelante S12 y S13): Importar, Hacer una copia, Mover, papelera, Compartir, enviar por correo, Descargar e historial de versiones. Tapar datos personales.
 - Guion y slides de S12 y S13 (último lote del bloque Archivo).
 - Render en Google Vids (voz Elio, sin música) y por lo tanto no hay archivo MP4.
 - Slides 16:9 de L1 (se reciclan S01 a S05; no se armaron en este lote).

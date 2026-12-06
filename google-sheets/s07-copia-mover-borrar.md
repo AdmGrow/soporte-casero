@@ -10,14 +10,14 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
+
 Título del plan (se acortó a 54 caracteres para el límite de 60 de los Shorts): Cómo hacer una copia, mover y borrar una hoja de Sheets #Shorts
 
-Fuente oficial (consultada el 29/11/2026):
+Fuente oficial (consultada el 06/12/2026):
 https://support.google.com/docs/answer/49114?hl=es-419
 https://support.google.com/docs/answer/9330963?hl=es-419
 https://support.google.com/docs/answer/1632199?hl=es-419  
-La ayuda confirma Archivo → Crear una copia, con nombre y ubicación en Drive. El botón de nivel superior «Mover la hoja de cálculo a otra carpeta» está en la guía del lector de pantalla (1632199). «Mover a la papelera» aparece en el menú habitual: confirmar el rótulo en la captura. Sin mostrar carpetas personales.
+El menú real (es-419) dice «Hacer una copia», no «Crear una copia». El cuadro se llama «Copiar documento», con nombre, carpeta («Mi unidad» en el ejemplo) y el botón «Hacer una copia». Los ítems del menú son «Mover» y «Mover a la papelera». En este lote no está el cuadro del selector de carpeta (s07/02 y s07/03 quedaron como la hoja vacía, idénticos); el menú se toma de la captura real de Archivo. Sin mostrar carpetas personales.
 Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personales.
 
 ## Descripción (YouTube)
@@ -25,9 +25,9 @@ Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personale
 ¿Querés una copia de tu planilla, moverla de carpeta, o mandarla a la papelera, sin perderte en Drive?
 
 Cómo copiar, mover y borrar el archivo (no una pestaña):
-1) Copia: en Archivo, hacé clic en Crear una copia. Poné un nombre y elegí dónde guardarla en Drive.
-2) Mover: usá Mover la hoja de cálculo a otra carpeta (también hay un botón arriba). Elegí la carpeta y confirmá. En las capturas no se muestran carpetas personales.
-3) Borrar: en Archivo, buscá la opción para mover el archivo a la papelera y confirmá el rótulo en la captura. Queda en la papelera de Drive.
+1) Copia: en Archivo, hacé clic en Hacer una copia. Se abre el cuadro Copiar documento: poné un nombre y elegí dónde guardarla en Drive.
+2) Mover: en Archivo, hacé clic en Mover. Se abre el selector de carpeta de Drive; en este tutorial no mostramos carpetas personales.
+3) Borrar: en Archivo, hacé clic en Mover a la papelera. Queda en la papelera de Drive.
 
 Guía completa con capturas: (se agrega el post del sitio cuando esté publicado)
 Video completo: (se agrega el link de L2 cuando esté subido)
@@ -42,11 +42,11 @@ Dale me gusta y suscribite.
 
 ## Comentario fijado
 
-📌 Fuentes: Ayuda oficial, «Crea, visualiza o descarga un archivo»: https://support.google.com/docs/answer/49114?hl=es-419 (Archivo → Crear una copia). También: https://support.google.com/docs/answer/9330963?hl=es-419 y el botón Mover, en https://support.google.com/docs/answer/1632199?hl=es-419
+📌 Fuentes: Ayuda oficial, «Crea, visualiza o descarga un archivo»: https://support.google.com/docs/answer/49114?hl=es-419 (Archivo → Hacer una copia; el cuadro se llama Copiar documento). También: https://support.google.com/docs/answer/9330963?hl=es-419 y el botón Mover, en https://support.google.com/docs/answer/1632199?hl=es-419
 
 ## Etiquetas
 
-google sheets, hacer una copia google sheets, crear una copia sheets, mover hoja google drive, papelera google sheets, borrar hoja de cálculo, hojas de cálculo de google, tutorial google sheets, soporte casero, tutorial en español, shorts
+google sheets, hacer una copia google sheets, copiar documento sheets, mover hoja google drive, mover a la papelera google sheets, borrar hoja de cálculo, hojas de cálculo de google, tutorial google sheets, soporte casero, tutorial en español, shorts
 
 ## Notas del orador (solo narración, para Google Vids)
 
@@ -54,23 +54,21 @@ Escena 1 — s07-s01.png
 ¿Querés una copia de tu planilla, moverla de carpeta, o mandarla a la papelera, sin perderte en Drive?
 
 Escena 2 — s07-s02.png  
-Para la copia, en el menú Archivo hacé clic en Crear una copia. Poné un nombre y elegí dónde guardarla.
+Para la copia, en el menú Archivo hacé clic en Hacer una copia. Se abre el cuadro Copiar documento: poné un nombre y elegí dónde guardarla.
 
 Escena 3 — s07-s03.png  
-Para moverla, usá Mover la hoja de cálculo a otra carpeta. En las capturas no vamos a mostrar carpetas personales.
+Para moverla, en Archivo hacé clic en Mover. Se abre el selector de carpeta de Drive; en este tutorial no mostramos carpetas personales.
 
 Escena 4 — s07-s04.png  
-Para borrarla, en Archivo buscá la opción de mover el archivo a la papelera, y confirmá el rótulo en pantalla. Queda en la papelera de Drive.
+Para borrarla, en Archivo hacé clic en Mover a la papelera. Queda en la papelera de Drive.
 
 Escena 5 — s07-s05.png  
 Ya sabés copiar, mover y mandar a la papelera una hoja. Dale me gusta y suscribite.
 
 ## Capturas
 
-Usar la barra real de «Gastos del mes», con recuadro sobre Archivo.
+Capturas reales recortadas (sin barra de URL ni avatar). Versiones en capturas/s07/enmascaradas/, sin pisar los PNG originales.
 
-Faltan (recuadros «Captura pendiente»):
-- Menú Archivo abierto, con Crear una copia marcado (confirmar el rótulo).
-- Cuadro de crear copia: nombre de ejemplo, selector de carpeta tapado o genérico, sin rutas personales.
-- Botón o ítem Mover la hoja de cálculo a otra carpeta, con el selector de carpeta recortado.
-- Ítem para mover a la papelera, con el rótulo real de la interfaz.
+- Menú Archivo con «Hacer una copia», «Mover» y «Mover a la papelera» (el menú se tomó de s11/01, mismos rótulos: s07/01 es el cuadro Copiar documento; s07/02 y s07/03 son la hoja vacía, idénticos; s07/04 es un duplicado de s09/01).
+- Cuadro «Copiar documento» (s07/01), con el botón «Hacer una copia» marcado. Carpeta: «Mi unidad».
+- No hay captura del selector de carpeta de «Mover». En la slide se explica el paso y no se muestran carpetas personales.

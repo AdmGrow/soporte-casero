@@ -10,12 +10,13 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
+
 Título del plan (se acortó a 56 caracteres para el límite de 60 de los Shorts): Cómo compartir una hoja de Google Sheets (roles y enlace) #Shorts
 
-Fuente oficial (consultada el 29/11/2026):
-https://support.google.com/drive/answer/2494822?hl=es-419  
-Roles Lector, Comentador o Editor. Acceso general: Restringido, o Cualquier persona que tenga el vínculo, con rol y Copiar vínculo. Tapar correos, avatares y nombres reales.
+Fuente oficial (consultada el 06/12/2026):
+https://support.google.com/drive/answer/2494822?hl=es-419
+https://support.google.com/drive/answer/7166529?hl=es-419
+La ayuda de Drive confirma los roles Lector, Comentarista y Editor. Lector puede ver, y no puede comentar ni editar. Comentarista puede ver y comentar, y no puede editar. Editor puede ver, comentar y editar. En la captura, Acceso general está en Restringido («Solo los usuarios con acceso pueden abrir el enlace») y aparece Copiar enlace. El tooltip del botón Compartir dice «Privado, solo para mí». No se abrió el desplegable de roles ni se cambió el acceso del archivo. Los nombres, el correo y los avatares van tapados.
 Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personales.
 
 ## Descripción (YouTube)
@@ -23,9 +24,9 @@ Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personale
 ¿Querés que alguien vea o edite tu planilla, sin pasarle un archivo por WhatsApp?
 
 Cómo compartir:
-1) Arriba a la derecha, hacé clic en Compartir. También está en el menú Archivo.
-2) Escribí el correo (en el ejemplo, uno ficticio) y elegí el rol: Lector, Comentador o Editor. Después, Enviar.
-3) Si preferís un enlace, en Acceso general podés pasar de Restringido a Cualquier persona que tenga el vínculo, elegir el rol y copiar el vínculo. Cuidado: cualquiera con el link puede entrar.
+1) Arriba a la derecha, hacé clic en Compartir. El candado puede decir Privado, solo para mí. También está en el menú Archivo.
+2) En el cuadro Compartir, en Acceso general ves Restringido: solo las personas con acceso pueden abrir el enlace. También está Copiar enlace. En este tutorial no cambiamos el acceso del archivo.
+3) Al compartir, elegís un rol. Según la ayuda oficial de Google Drive: Lector puede ver, pero no comentar ni editar. Comentarista puede ver y comentar, pero no editar. Editor puede ver, comentar y editar.
 
 Guía completa con capturas: (se agrega el post del sitio cuando esté publicado)
 Video completo: (se agrega el link de L2 cuando esté subido)
@@ -40,12 +41,12 @@ Dale me gusta y suscribite.
 
 ## Comentario fijado
 
-📌 Fuente: Ayuda oficial de Google Drive, «Cómo compartir y administrar el acceso a archivos y carpetas»: https://support.google.com/drive/answer/2494822?hl=es-419
-Ahí se confirman los roles Lector, Comentador o Editor, y el acceso por vínculo.
+📌 Fuente: Ayuda oficial de Google Drive, «Cómo compartir archivos desde Google Drive»: https://support.google.com/drive/answer/2494822?hl=es-419
+Ahí se confirman los roles Lector, Comentarista o Editor, y el acceso general (por ejemplo Restringido).
 
 ## Etiquetas
 
-google sheets, compartir google sheets, roles google drive, lector comentador editor, enlace google sheets, compartir hoja de cálculo, hojas de cálculo de google, tutorial google sheets, soporte casero, tutorial en español, shorts
+google sheets, compartir google sheets, roles google drive, lector comentarista editor, enlace google sheets, acceso general restringido, hojas de cálculo de google, tutorial google sheets, soporte casero, tutorial en español, shorts
 
 ## Notas del orador (solo narración, para Google Vids)
 
@@ -53,23 +54,21 @@ Escena 1 — s08-s01.png
 ¿Querés que alguien vea o edite tu planilla, sin pasarle un archivo por WhatsApp?
 
 Escena 2 — s08-s02.png  
-Arriba a la derecha, hacé clic en Compartir. También está en el menú Archivo.
+Arriba a la derecha, hacé clic en Compartir. El candado puede decir Privado, solo para mí. También está en el menú Archivo.
 
 Escena 3 — s08-s03.png  
-Escribí el correo de la persona, con un ejemplo ficticio, y elegí el rol: Lector, Comentador o Editor. Después, Enviar.
+En el cuadro Compartir, en Acceso general ves Restringido: solo las personas con acceso pueden abrir el enlace. También está Copiar enlace. En este tutorial no cambiamos el acceso del archivo.
 
 Escena 4 — s08-s04.png  
-Si preferís un enlace, en Acceso general podés pasar de Restringido a Cualquier persona que tenga el vínculo, elegir el rol y copiar el vínculo. Cuidado: cualquiera con el link puede entrar.
+Al compartir, elegís un rol. Según la ayuda oficial de Google Drive: Lector puede ver, pero no comentar ni editar. Comentarista puede ver y comentar, pero no editar. Editor puede ver, comentar y editar.
 
 Escena 5 — s08-s05.png  
-Ya sabés compartir una hoja, por persona o por enlace. Dale me gusta y suscribite.
+Ya sabés compartir una hoja y qué puede hacer cada rol. Dale me gusta y suscribite.
 
 ## Capturas
 
-Usar la barra real de «Gastos del mes», con recuadro sobre Archivo. El botón Compartir no entra en la toma actual.
+Capturas reales recortadas y tapadas en capturas/s08/enmascaradas/, sin pisar los originales.
 
-Faltan (recuadros «Captura pendiente»):
-- Botón Compartir arriba a la derecha, o Archivo → Compartir, marcado.
-- Cuadro Compartir con un correo ficticio, sin avatares ni nombres reales, y el menú de rol: Lector, Comentador o Editor.
-- Acceso general: Restringido y Cualquier persona que tenga el vínculo, con Copiar vínculo.
-Tapar cualquier dato personal si aparece.
+- s08/01: botón Compartir y tooltip «Privado, solo para mí», recortado sin el avatar de la esquina.
+- s08/02: cuadro Compartir, con avatar, nombre y correo tapados. Queda visible «Propietario», Acceso general: Restringido y Copiar enlace.
+- No hay captura del desplegable de roles (Lector / Comentarista / Editor): no se abrió, porque habría que cambiar el acceso del archivo, y Lucas no quiere nada compartido en Drive. En la slide los tres roles van en texto, con una línea de la ayuda oficial (https://support.google.com/drive/answer/2494822?hl=es-419).

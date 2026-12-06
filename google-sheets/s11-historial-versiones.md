@@ -8,12 +8,13 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
-Fuente oficial (consultada el 29/11/2026):
+
+Fuente oficial (consultada el 06/12/2026):
 https://support.google.com/docs/answer/190843?hl=es-419&co=GENIE.Platform%3DDesktop
 https://support.google.com/docs/answer/9331169?hl=es-419
 https://support.google.com/docs/answer/181110?hl=es-419&co=GENIE.Platform%3DDesktop  
-También Archivo → Historial de versiones → Ver el historial de versiones (9331169). Atajo de PC: Ctrl+Alt+Mayúsculas+H (181110). Hace falta permiso de edición. Restablecer esta versión; o crear una copia de esa versión. Sin nombres de editores reales. Al restablecer se borra el historial de cambios celda por celda previo: si lo necesitás, hacé una copia primero (190843).
+El menú real (es-419) es Archivo → Historial de versiones → «Ver historial de versiones», con el atajo Ctrl+Alt+Mayús+H (no «Ver el historial de versiones»). También aparece «Poner nombre a la versión actual». Hace falta permiso de edición. Restablecer esta versión, o crear una copia de esa versión. Sin nombres de editores. Al restablecer se borra el historial de cambios celda por celda previo: si lo necesitás, hacé una copia primero (190843).
+La toma s11/02 no es el panel Historial de versiones (es la hoja abierta, sin el panel); en las slides el panel se explica en texto y no se muestran nombres.
 Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personales.
 
 ## Descripción (YouTube)
@@ -21,8 +22,8 @@ Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personale
 ¿Borraste algo en la planilla y querés volver a cómo estaba antes?
 
 Cómo recuperar una versión:
-1) En Archivo, andá a Historial de versiones y hacé clic en Ver el historial de versiones. También sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha. Hace falta permiso de edición.
-2) En la lista, hacé clic en una marca de tiempo para ver esa versión. En la captura no deben verse nombres reales de editores.
+1) En Archivo, andá a Historial de versiones y hacé clic en Ver historial de versiones. El atajo es Control + Alt + Mayúsculas + H. También está el botón de Última edición, arriba a la derecha. Hace falta permiso de edición.
+2) En la lista, hacé clic en una marca de tiempo para ver esa versión. En este tutorial no se muestran nombres reales de editores.
 3) Si es la que querés, hacé clic en Restablecer esta versión. Si no estás seguro, podés crear una copia de esa versión, en vez de pisar la actual.
 
 Guía completa con capturas: (se agrega el post del sitio cuando esté publicado)
@@ -38,11 +39,11 @@ Dale me gusta y suscribite.
 
 ## Comentario fijado
 
-📌 Fuentes: Ayuda oficial, «Cómo ver los cambios de un archivo»: https://support.google.com/docs/answer/190843?hl=es-419&co=GENIE.Platform%3DDesktop y «Colabora en Hojas de cálculo»: https://support.google.com/docs/answer/9331169?hl=es-419 (Archivo → Historial de versiones). Atajo: https://support.google.com/docs/answer/181110?hl=es-419&co=GENIE.Platform%3DDesktop
+📌 Fuentes: Ayuda oficial, «Cómo ver los cambios de un archivo»: https://support.google.com/docs/answer/190843?hl=es-419&co=GENIE.Platform%3DDesktop y «Colabora en Hojas de cálculo»: https://support.google.com/docs/answer/9331169?hl=es-419 (Archivo → Historial de versiones → Ver historial de versiones). Atajo Ctrl+Alt+Mayús+H: https://support.google.com/docs/answer/181110?hl=es-419&co=GENIE.Platform%3DDesktop
 
 ## Etiquetas
 
-google sheets, historial de versiones google sheets, recuperar versión anterior sheets, restablecer versión google, última edición hojas de cálculo, tutorial google sheets, hojas de cálculo de google, soporte casero, tutorial en español, shorts
+google sheets, historial de versiones google sheets, ver historial de versiones, recuperar versión anterior sheets, restablecer versión google, última edición hojas de cálculo, tutorial google sheets, hojas de cálculo de google, soporte casero, tutorial en español, shorts
 
 ## Notas del orador (solo narración, para Google Vids)
 
@@ -50,10 +51,10 @@ Escena 1 — s11-s01.png
 ¿Borraste algo en la planilla y querés volver a cómo estaba antes?
 
 Escena 2 — s11-s02.png  
-En el menú Archivo, andá a Historial de versiones y hacé clic en Ver el historial de versiones. También sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha.
+En el menú Archivo, andá a Historial de versiones y hacé clic en Ver historial de versiones. El atajo es Control + Alt + Mayúsculas + H. También está el botón de Última edición, arriba a la derecha.
 
 Escena 3 — s11-s03.png  
-En la lista, hacé clic en una marca de tiempo para ver esa versión. Hace falta permiso de edición. En la captura no van a verse nombres reales de editores.
+En la lista, hacé clic en una marca de tiempo para ver esa versión. Hace falta permiso de edición. En este tutorial no mostramos nombres reales de editores.
 
 Escena 4 — s11-s04.png  
 Si esa es la que querés, hacé clic en Restablecer esta versión. Si no estás seguro, podés crear una copia de esa versión, en vez de pisar la actual.
@@ -63,10 +64,7 @@ Ya sabés recuperar una versión anterior. Dale me gusta y suscribite.
 
 ## Capturas
 
-Usar la barra real de «Gastos del mes», con recuadro sobre Archivo. El botón Última edición no entra en la toma actual.
+Captura real recortada en capturas/s11/enmascaradas/, sin pisar el original.
 
-Faltan (recuadros «Captura pendiente»):
-- Menú Archivo → Historial de versiones → Ver el historial de versiones, marcado.
-- Panel del historial, con marcas de tiempo; tapar o recortar nombres y fotos de editores.
-- Botón Restablecer esta versión, y si se ve, Más → Crear una copia.
-Sin datos personales.
+- s11/01: Archivo → Historial de versiones, submenú con «Ver historial de versiones» y el atajo Ctrl+Alt+Mayús+H, marcado.
+- s11/02 no es el panel Historial de versiones (es la hoja abierta). El panel y el botón Restablecer esta versión se explican en el guion, sin mostrar nombres de editores.
