@@ -23,7 +23,9 @@ https://support.google.com/docs/answer/1632199?hl=es-419
 
 Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personales.
 
-**Slides:** en este turno no se arman slides propias de L2. El video se arma después en Google Vids, en 16:9, reciclando el material de S06 a S13 con esta narración. Los guiones de S12 y S13 (configuración e imprimir) salen en el lote siguiente; este largo ya los cubre, porque se publica antes que esos Shorts.
+**Slides:** no se arman slides propias de L2. El video se arma después en Google Vids, en 16:9, reciclando el material de S06 a S13 con esta narración. Los guiones y las slides de S12 y S13 ya están; igual, L2 se publica antes que esos Shorts.
+
+**Duración de la narración:** ampliada el 06/12/2026 a unas 1246 palabras (unos 9,6 minutos a 130 palabras por minuto), para superar los 8 minutos y admitir mid-rolls.
 
 ## Descripción (YouTube)
 
@@ -31,15 +33,15 @@ Documento de ejemplo: planilla genérica «Gastos del mes», sin datos personale
 
 Capítulos:
 00:00 Introducción
-00:40 Importar un Excel o un CSV
-02:00 Crear una copia, mover y papelera
-03:20 Compartir: roles y enlace
-04:40 Enviar por correo, en Excel o PDF
-05:50 Descargar en Excel, PDF o CSV
-07:00 Recuperar una versión anterior
-08:10 Configuración: región, moneda y zona horaria
-09:10 Imprimir y configurar la página
-10:00 Cierre
+00:41 Importar un Excel o un CSV
+01:59 Crear una copia, mover y papelera
+03:00 Compartir: roles y enlace
+04:02 Enviar por correo, en Excel o PDF
+05:04 Descargar en Excel, PDF o CSV
+05:55 Recuperar una versión anterior
+06:59 Configuración: región, moneda y zona horaria
+08:00 Imprimir y configurar la página
+08:49 Cierre
 
 (Los tiempos se ajustan cuando esté el MP4.)
 
@@ -80,35 +82,35 @@ En este video vamos a recorrer el menú Archivo de Google Sheets, en el navegado
 
 ### Capítulo 1 — Importar un Excel o un CSV
 
-Si tenés un archivo de Excel, o un CSV, y lo querés pasar a Google Sheets, no hace falta copiar celda por celda. Abrí una hoja, o creá una nueva, y en el menú Archivo hacé clic en Importar. Elegí el archivo y hacé clic en Seleccionar. La ayuda oficial de Google explica este paso para un Excel: el archivo original no se modifica, aunque después edites la hoja. Si lo tuyo es un CSV, usá el mismo cuadro y confirmá en pantalla que aparece tu archivo. Después elegí una opción: crear una hoja de cálculo nueva, insertar hojas nuevas, o reemplazar una hoja de cálculo. Clic en Importar datos, y si te pide Abrir ahora, hacé clic. Listo: los datos quedan en Sheets, y se guardan solos en Drive.
+Si tenés un archivo de Excel, o un CSV, y lo querés pasar a Google Sheets, no hace falta copiar celda por celda. Por ejemplo, te mandan «gastos-enero.xlsx», o un CSV del banco, y lo querés sumar a «Gastos del mes». Abrí una hoja, o creá una nueva, y en el menú Archivo hacé clic en Importar. Elegí el archivo y hacé clic en Seleccionar. La ayuda oficial de Google explica este paso para un Excel: el archivo original no se modifica, aunque después edites la hoja. Si lo tuyo es un CSV, usá el mismo cuadro y confirmá en pantalla que aparece tu archivo. Después elegí una opción: crear una hoja de cálculo nueva, insertar hojas nuevas, o reemplazar una hoja de cálculo. Si no querés pisar «Gastos del mes», elegí crear una hoja nueva, o insertar hojas nuevas. Reemplazar, solo si estás seguro. Clic en Importar datos, y si te pide Abrir ahora, hacé clic. Listo: los datos quedan en Sheets, y se guardan solos en Drive.
 
 ### Capítulo 2 — Crear una copia, mover y papelera
 
-A veces necesitás un duplicado, por ejemplo una copia de «Gastos del mes» para febrero, sin tocar la de enero. En Archivo, hacé clic en Crear una copia. Poné un nombre y elegí dónde guardarla en Drive. Si también querés mover el archivo, usá Mover la hoja de cálculo a otra carpeta: está como botón arriba, y suele estar en el menú. Elegí la carpeta y confirmá. En este tutorial no mostramos carpetas personales: usá una carpeta tuya, genérica. Y si ya no la necesitás, en Archivo buscá la opción para mover el archivo a la papelera, y confirmá el rótulo en pantalla. No desaparece al toque: queda en la papelera de Drive, por si te arrepentís.
+A veces necesitás un duplicado, por ejemplo una copia de «Gastos del mes» para febrero, sin tocar la de enero. En Archivo, hacé clic en Crear una copia. Poné un nombre, como «Gastos de febrero», y elegí dónde guardarla en Drive. Si también querés mover el archivo, usá Mover la hoja de cálculo a otra carpeta: está como botón arriba, y suele estar en el menú. Elegí la carpeta, por ejemplo una carpeta del año, y confirmá. En este tutorial no mostramos carpetas personales: usá una carpeta tuya, genérica. Y si ya no la necesitás, en Archivo buscá la opción para mover el archivo a la papelera, y confirmá el rótulo en pantalla. No desaparece al toque: queda en la papelera de Drive, y de ahí la podés restaurar si te arrepentís.
 
 ### Capítulo 3 — Compartir: roles y enlace
 
-Si querés que alguien vea o edite la planilla, no hace falta mandarle un archivo por WhatsApp. Arriba a la derecha, hacé clic en Compartir; también está en el menú Archivo. Escribí el correo, con un ejemplo ficticio, y elegí el rol: Lector, para que solo vea; Comentador, para que deje comentarios; o Editor, para que pueda cambiar la hoja. Después, Enviar. Si preferís un enlace, en Acceso general podés pasar de Restringido a Cualquier persona que tenga el vínculo, elegir el rol y copiar el vínculo. Cuidado: cualquiera que tenga ese link puede entrar, según el rol que le hayas puesto. En las capturas tapamos correos, avatares y nombres reales.
+Si querés que alguien vea o edite la planilla, no hace falta mandarle un archivo por WhatsApp. Arriba a la derecha, hacé clic en Compartir; también está en el menú Archivo. Escribí el correo, con un ejemplo ficticio, y elegí el rol. Lector, si solo necesita ver el total del mes. Comentador, si va a dejar notas. O Editor, si es quien carga gastos nuevos, como un familiar. Después, Enviar. Si preferís un enlace, en Acceso general podés pasar de Restringido a Cualquier persona que tenga el vínculo, elegir el rol y copiar el vínculo. Cuidado: cualquiera que tenga ese link puede entrar, según el rol que le hayas puesto. Para una planilla de gastos, conviene dejarlo en Restringido y sumar a la persona por correo. En las capturas tapamos correos, avatares y nombres reales.
 
 ### Capítulo 4 — Enviar por correo, en Excel o PDF
 
-A veces la otra persona no usa Google Sheets, y lo que necesita es un adjunto. En Archivo, hacé clic en Enviar por correo electrónico como archivo adjunto. Si tu menú muestra otro rótulo, o un submenú de correo, usá el que veas en pantalla. En Adjuntar como, elegí Microsoft Excel o PDF, según lo que le sirva. Escribí el destinatario, el asunto y un mensaje. Si querés, marcá Enviarme una copia, y hacé clic en Enviar. Usá un correo de ejemplo: no hace falta abrir la libreta de contactos real. Así le llega una copia, y tu hoja se queda en Drive.
+A veces la otra persona no usa Google Sheets, y lo que necesita es un adjunto. Por ejemplo, el contador trabaja en Excel, o un familiar solo quiere ver el resumen en PDF, sin cuenta de Google. En Archivo, hacé clic en Enviar por correo electrónico como archivo adjunto. Si tu menú muestra otro rótulo, o un submenú de correo, usá el que veas en pantalla. En Adjuntar como, elegí Microsoft Excel si tiene que seguir editando, o PDF si solo tiene que leerlo. Escribí el destinatario, un asunto claro, como «Gastos de diciembre», y un mensaje. Si querés, marcá Enviarme una copia, y hacé clic en Enviar. Usá un correo de ejemplo: no hace falta abrir la libreta de contactos real. Así le llega una copia, y tu hoja se queda en Drive.
 
 ### Capítulo 5 — Descargar en Excel, PDF o CSV
 
-Si lo que querés es el archivo en tu computadora, andá a Archivo y hacé clic en Descargar. En algunas cuentas dice Descargar como: usá el rótulo de tu pantalla. Elegí el formato: Microsoft Excel, PDF, o valores separados por comas, CSV. La ayuda oficial también menciona ODS, entre otros. El archivo se descarga en la computadora, y el original se queda en Drive, guardándose solo. No reemplaza a tu hoja de Google: es una copia en ese formato.
+Si lo que querés es el archivo en tu computadora, andá a Archivo y hacé clic en Descargar. En algunas cuentas dice Descargar como: usá el rótulo de tu pantalla. Elegí el formato según para qué lo necesitás: Microsoft Excel, si vas a seguir trabajando con fórmulas; PDF, si querés una foto fija del mes, para archivar o imprimir después; o valores separados por comas, CSV, si lo vas a abrir en otro programa. La ayuda oficial también menciona ODS, entre otros. El archivo se descarga en la computadora, y el original se queda en Drive, guardándose solo. No reemplaza a tu hoja de Google: es una copia en ese formato.
 
 ### Capítulo 6 — Recuperar una versión anterior
 
-Si borraste un gasto, o cambiaste algo que no era, podés volver atrás. En Archivo, andá a Historial de versiones y hacé clic en Ver el historial de versiones. En la computadora también sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha. Hace falta permiso de edición. En la lista, hacé clic en una marca de tiempo para ver esa versión. En este tutorial no mostramos nombres reales de editores. Si esa es la que querés, hacé clic en Restablecer esta versión. Ojo: al restablecer, se borra el historial de cambios celda por celda de antes. Si necesitás conservarlo, primero creá una copia de esa versión, y trabajá sobre la copia.
+Si borraste un gasto, por ejemplo la fila de Alquiler, o cambiaste un monto que no era, podés volver atrás. En Archivo, andá a Historial de versiones y hacé clic en Ver el historial de versiones. En la computadora también sirve Control + Alt + Mayúsculas + H, o el botón de Última edición, arriba a la derecha. Hace falta permiso de edición. En la lista, hacé clic en una marca de tiempo para ver esa versión, y fijate si el Alquiler volvió a aparecer. En este tutorial no mostramos nombres reales de editores. Si esa es la que querés, hacé clic en Restablecer esta versión. Ojo: al restablecer, se borra el historial de cambios celda por celda de antes. Si no estás seguro, o necesitás conservarlo, primero creá una copia de esa versión, y trabajá sobre la copia.
 
 ### Capítulo 7 — Configuración: región, moneda y zona horaria
 
-Los números, la moneda y las fechas dependen de la configuración de la hoja, no solo de tu cuenta. En Archivo, hacé clic en Configuración. En General, elegí la configuración regional, por ejemplo Argentina, y la zona horaria que corresponda. Después, Guardar configuración. Ese cambio se aplica a toda la hoja, y lo ven todas las personas que trabajen en el archivo, estén donde estén. Cambia el formato predeterminado de moneda, fecha y número. No cambia el idioma de la interfaz: eso se regula en la cuenta de Google. En este canal usamos Argentina, para que los ejemplos cierren con el uso local.
+Los números, la moneda y las fechas dependen de la configuración de la hoja, no solo de tu cuenta. En Archivo, hacé clic en Configuración. En General, elegí la configuración regional, por ejemplo Argentina, y la zona horaria que corresponda, y después Guardar configuración. Con Argentina, el formato predeterminado suele ser fecha tipo 31/12/2026, decimales con coma, y la moneda en pesos. Si la hoja está en otra región, un 1.500 puede leerse distinto, y las fechas se te pueden dar vuelta. Ese cambio se aplica a toda la hoja, y lo ven todas las personas que trabajen en el archivo, estén donde estén. La zona horaria también importa para las funciones de fecha y hora. No cambia el idioma de la interfaz: eso se regula en la cuenta de Google.
 
 ### Capítulo 8 — Imprimir y configurar la página
 
-Cuando necesitás una copia en papel, o un PDF con vista de impresión, andá a Archivo e Imprimir, o presioná Control + P. También suele haber un botón de imprimir en la barra. Ahí podés elegir qué hojas imprimir, qué incluir y el diseño de la página. Confirmá en la captura las opciones exactas de tu pantalla, y no hace falta inventar márgenes ni escalas que no veamos. Cuando esté listo, imprimí o, si tu destino lo permite, guardá como PDF.
+Cuando necesitás una copia en papel, o un PDF con vista de impresión, andá a Archivo e Imprimir, o presioná Control + P. También suele haber un botón de imprimir en la barra. Ahí podés elegir qué hojas imprimir: en el ejemplo, solo la pestaña de gastos, no las hojas vacías. También podés elegir el diseño, por ejemplo horizontal si hay muchas columnas, y qué incluir, como los encabezados. Confirmá en la captura las opciones exactas de tu pantalla, y no hace falta inventar márgenes ni escalas que no veamos. Cuando esté listo, imprimí o, si tu destino lo permite, guardá como PDF desde ese mismo cuadro.
 
 ### Cierre
 
