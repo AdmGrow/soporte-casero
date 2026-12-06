@@ -9,8 +9,7 @@ El 29/11/2026 se armaron guion y Slides 9:16 de dos Shorts con la numeración **
 
 ## Google Slides (carpeta de la serie, ya renombradas)
 
-- S35: https://docs.google.com/presentation/d/1RD_YjG5tI1DMKsjMyQHrJsVAmKapN_qYsbvNOEPC07o/edit
-- Borrador S36-S37: https://docs.google.com/presentation/d/164zYpA5Zp0G1Q9VZ3_WrnJnRkVu3xsGZCMUfgEKNmD0/edit
+S35 y el borrador S36-S37 son presentaciones internas del canal (privadas; no se publica el enlace).
 
 En el Sheet del plan, las pestañas que se habían creado como «Guion S03» y «Guion S04» se renombraron a **Guion S35** y **Guion borrador S36-S37** para no chocar con los S03 y S04 nuevos (seleccionar celdas / pestañas).
 

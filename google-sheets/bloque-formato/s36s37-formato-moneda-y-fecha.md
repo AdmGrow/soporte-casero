@@ -10,8 +10,7 @@ Largo asociado (después): L6 — Google Sheets: menú Formato paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/164zYpA5Zp0G1Q9VZ3_WrnJnRkVu3xsGZCMUfgEKNmD0/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Fuente oficial (consultada el 29/11/2026):  
 https://support.google.com/docs/answer/56470?hl=es-419  
 Confirma: seleccionar el rango, Formato → Número, y elegir Moneda, Fecha o un formato personalizado. El aspecto predeterminado sigue la configuración regional de la hoja.

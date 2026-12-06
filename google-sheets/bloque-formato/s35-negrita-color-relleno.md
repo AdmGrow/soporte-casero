@@ -10,8 +10,7 @@ Largo asociado (después): L6 — Google Sheets: menú Formato paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/1RD_YjG5tI1DMKsjMyQHrJsVAmKapN_qYsbvNOEPC07o/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Fuente oficial (consultada el 29/11/2026):  
 https://support.google.com/docs/answer/46973?hl=es-419  
 Confirma: seleccionar celdas y usar la barra de herramientas (Negrita, Color del texto, Color de relleno). Atajo de negrita: Control + B (Windows) o Comando + B (Mac).

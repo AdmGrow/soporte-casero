@@ -8,8 +8,7 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/1HDjGi5j0JYuMEDTrA2Uc0rMWZsV54YWN5OL-FaHT6kA/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Fuente oficial (consultada el 29/11/2026):
 https://support.google.com/docs/answer/190843?hl=es-419&co=GENIE.Platform%3DDesktop
 https://support.google.com/docs/answer/9331169?hl=es-419
