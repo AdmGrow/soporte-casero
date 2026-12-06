@@ -8,8 +8,7 @@ Largo asociado (después): L1 — Google Sheets desde cero: crear, escribir y mo
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/15ubIL8wcAg7meCLMzEQxFBIAX5hObSc4mHOnqXtgXa8/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Título del plan (se acortó a 56 caracteres para el límite de 60 de los Shorts): Cómo agregar y cambiar el nombre de una pestaña en Google Sheets #Shorts
 
 Fuente oficial (consultada el 29/11/2026):  

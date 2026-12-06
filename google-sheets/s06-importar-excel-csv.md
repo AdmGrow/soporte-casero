@@ -8,8 +8,7 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/1gjP14G7J6Vkz2UkGmOZqrgXIR3U25cH21vBTxnr9iWY/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Fuente oficial (consultada el 29/11/2026):
 https://support.google.com/docs/answer/9331167?hl=es-419  
 La ayuda confirma Archivo → Importar para un archivo de Excel, con las opciones Crear hoja de cálculo nueva, Insertar hojas nuevas o Reemplazar una hoja de cálculo, e Importar datos. El Excel original no se modifica. El mismo cuadro de Importar suele aceptar también un CSV: confirmar en la captura, porque esa página no detalla el CSV paso a paso.
