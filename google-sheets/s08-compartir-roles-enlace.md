@@ -10,8 +10,7 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/1anlMPJtVhNlqEhD8RsHDaw2tlIXVTSc6EmTdEPUPY2A/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Título del plan (se acortó a 56 caracteres para el límite de 60 de los Shorts): Cómo compartir una hoja de Google Sheets (roles y enlace) #Shorts
 
 Fuente oficial (consultada el 29/11/2026):
@@ -71,6 +70,6 @@ Usar la barra real de «Gastos del mes», con recuadro sobre Archivo. El botón 
 
 Faltan (recuadros «Captura pendiente»):
 - Botón Compartir arriba a la derecha, o Archivo → Compartir, marcado.
-- Cuadro Compartir con un correo ficticio (por ejemplo ejemplo@correo.com), sin avatares ni nombres reales, y el menú de rol: Lector, Comentador o Editor.
+- Cuadro Compartir con un correo ficticio, sin avatares ni nombres reales, y el menú de rol: Lector, Comentador o Editor.
 - Acceso general: Restringido y Cualquier persona que tenga el vínculo, con Copiar vínculo.
 Tapar cualquier dato personal si aparece.

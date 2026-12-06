@@ -10,8 +10,7 @@ Largo asociado (después): L2 — Google Sheets: menú Archivo paso a paso (tuto
 Categoría: Educación · No es para niños  
 IA: Contenido alterado o sintético = Sí. Descripción: «Voz generada con IA». Voz Elio, sin música.
 
-Slides (borrador): https://docs.google.com/presentation/d/1oWKzmqzNhyMc_sk6RSFJYdiKudX5f8TH7a1XoBKjSK0/edit
-
+Slides (borrador): presentación interna del canal (privada; no se publica el enlace).
 Título del plan (se acortó a 54 caracteres para el límite de 60 de los Shorts): Cómo enviar un Google Sheets por correo (Excel o PDF) #Shorts
 
 Fuente oficial (consultada el 29/11/2026):
