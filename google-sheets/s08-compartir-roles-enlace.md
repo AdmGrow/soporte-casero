@@ -71,4 +71,4 @@ Capturas reales recortadas y tapadas en capturas/s08/enmascaradas/, sin pisar lo
 
 - s08/01: botón Compartir y tooltip «Privado, solo para mí», recortado sin el avatar de la esquina.
 - s08/02: cuadro Compartir, con avatar, nombre y correo tapados. Queda visible «Propietario», Acceso general: Restringido y Copiar enlace.
-- No hay captura del desplegable de roles (Lector / Comentarista / Editor): no se abrió, porque habría que cambiar el acceso del archivo, y Lucas no quiere nada compartido en Drive. En la slide los tres roles van en texto, con una línea de la ayuda oficial (https://support.google.com/drive/answer/2494822?hl=es-419).
+- No hay captura del desplegable de roles (Lector / Comentarista / Editor): no se abrió, porque habría que cambiar el acceso del archivo, y el dueño del canal no quiere nada compartido en Drive. En la slide los tres roles van en texto, con una línea de la ayuda oficial (https://support.google.com/drive/answer/2494822?hl=es-419).
